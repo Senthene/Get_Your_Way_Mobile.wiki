@@ -1,51 +1,7 @@
-Version : 1.1 Nombre de pages : 12
-Référence : referentiel_qualite/DSL.plan_type.doc
-UV UMLP
-Département ASI – INSA-ROUEN
-BP 08 – Avenue de l’Université
-76801 SAINT-ETIENNE-DU-ROUVRAY Cedex
-Rédaction du Document de
-Spécifications Logiciel
- Instruction Générale Qualité
-Rédaction du Document de Spécifications Logiciel
-Version : 1.1 Page : 2
-Référence referentiel_qualite/DSL.plan_type.doc
-Page de service
-Historique des évolutions
-Version Date Auteur Pages/parties
-modifiées
-Description
-1.0 26/03/2004 FBA Toutes Ce document a été établi à partir
-d’éléments initialement rédigés par
-Arnaud Deromas pour la Junior
-Entreprise EDIS (http://www.fiifo.upsud.fr/Actu/Initiatives/EDIS.htm).
-Ils ont été adaptés aux mini-projets
-proposés dans l’UV UMLP.
-1.1 25/02/2005 FBA Toutes Refonte pour le semestre 2005P
-Suivi des diffusions
-Entité Nom
-Etudiants de l’UV UMLP tous
-Intervenants de l’UV UMLP tous
-Nom et qualité Date et visa
-Auteur :
-FBA
-le :
-Vérificateur :
-FFI
-le :
-Approbateur : le :
-Documents associés
-Document Référence
-Manuel Qualité du mini-projet UMLP
-manuel_qualite.doc
-dans :
-http://asi.insa-rouen.fr/enseignement/siteUV/genie_logiciel/referentiel_qualite/
-[MQ]
-Rédaction du Document de Spécifications Logiciel
-Version : 1.1 Page : 3
-Référence referentiel_qualite/DSL.plan_type.doc
+
 SOMMAIRE
 Sommaire........................................................................................................ 3
+
 1 Introduction ............................................................................................... 4
 2 Domaines d’application ............................................................................. 5
 3 Contenu du DSL........................................................................................ 6
