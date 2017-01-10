@@ -1,71 +1,28 @@
-INTRODUCTION
-INSTALLATION
-DEMARRAGE
-UTILISATION
+# Read Me - Find Your Way
 
 
+## Table des Matières
 
-# Title
-
-![banner]()
-
-![badge]()
-![badge]()
-
-> This is an example file with maximal choices selected.
-
-This is a long description.
-
-## Table of Contents
-
-- [Security](#security)
-- [Background](#background)
-- [Install](#install)
-- [Usage](#usage)
+- [Introduction](#introduction)
+- [installation](#installation)
+- [Démarrage](#demarrage)
+- [Utilisation](#utilisation)
 - [API](#api)
-- [Contribute](#contribute)
+- [A venir](#avenir)
 - [License](#license)
 
-## Security
+## Introduction
 
-### Any optional sections
+## Installation
 
-## Background
+## Démarrage
 
-### Any optional sections
-
-## Install
-
-This module depends upon a knowledge of [Markdown]().
-
-```
-```
-
-### Any optional sections
-
-## Usage
-
-```
-```
-
-### Any optional sections
+## Utilisation
 
 ## API
 
-### Any optional sections
-
-## More optional sections
-
-## Contribute
-
-See [the contribute file](contribute.md)!
-
-PRs accepted.
-
-Small note: If editing the Readme, please conform to the [standard-readme](https://github.com/RichardLitt/standard-readme) specification.
-
-### Any optional sections
+## A venir
 
 ## License
 
-[MIT © Richard McRichface.](../LICENSE)
+[Find your Way © BDC Corp.](../LICENSE)
