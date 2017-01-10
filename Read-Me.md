@@ -4,7 +4,7 @@
 ## Table des Matières
 
 - [Introduction](#introduction)
-- [installation](#installation)
+- [Installation et démarrage de l'application mobile](#installation)
 - [Démarrage](#demarrage)
 - [Utilisation](#utilisation)
 - [API](#api)
@@ -19,15 +19,22 @@ Cette solution se décompose en deux outils:
 - Permet de renseigner son établissement sur la plateforme Get Your Way (insertion des plans, paramétrage, impression des QR code et indication de placement, etc...
 - Application Mobile: Permet de retrouver son chemin au sein de l’établissement grâce aux flashes codes QR disposés dans les points clés du bâtiment.
 
-## Installation de l'application mobile
+## Installation et démarrage de l'application mobile
 
-## Démarrage
+La source de l'application mobile est disponible sur cet espace GIT.
+Pour pouvoir la lancer, un device android est nécessaire. La version XXXXXX est à minima recommandée.
+Il existe tout de même la possibilité d'avoir accès à un émulateur, la solution la plus simple et efficace étant l'installation à partir de l'IDE Android Studio.
 
 ## Utilisation
 
 ## API
 
+Une API permettant XXXXXXXXXXXX est en cours de développement.
+Elle sera disponible sur XXXXXXXX.
+
 ## A venir
+
+Comme précisé dans la partie "ISSUE" de cette branche GITHUB, certaines fonctionnalités n'on' pu être développées dans cette première version de l'application et devront être prise en charge lors de prochain déploiement 
 
 ## License
 
