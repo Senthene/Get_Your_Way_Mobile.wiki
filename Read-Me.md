@@ -5,7 +5,6 @@
 
 - [Introduction](#introduction)
 - [Installation et démarrage de l'application mobile](#installation)
-- [Démarrage](#demarrage)
 - [Utilisation](#utilisation)
 - [API](#api)
 - [A venir](#avenir)
