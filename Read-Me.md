@@ -27,6 +27,13 @@ Il existe tout de même la possibilité d'avoir accès à un émulateur, la solu
 
 ## Utilisation
 
+L'utilisation de l'application est assez intuitive étant donnée qu'elle a été développée en prenant en compte les spécificité de l'utilisateur qui n'est pas forcément digital native.
+La prise en main est simple et permet d'accéder à plusieurs fonctionnalités:
+- XXXXXXXXXX
+- XXXXXXXXXX
+- XXXXXXXXXX
+- XXXXXXXXXX
+
 ## API
 
 Une API permettant XXXXXXXXXXXX est en cours de développement.
