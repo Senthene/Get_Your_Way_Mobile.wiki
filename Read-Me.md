@@ -1,4 +1,4 @@
-# Read Me - Find Your Way
+# Read Me - Find Your Way (Application mobile)
 
 
 ## Table des Matières
