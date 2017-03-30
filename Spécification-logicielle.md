@@ -1,4 +1,4 @@
-# Read Me - Spécifications logicielle (Interface Web)
+# Spécifications logicielle (Interface mobile)
 
 
 ## Table des Matières
@@ -13,10 +13,9 @@
 
 
 ## 1. Présentation du projet
-1.1.	Contexte	
-q"(zgwerggrgwerg
-1.2.	Objectifs	
-1.3.	Opportunités	
+* 1.1.	Contexte	
+* 1.2.	Objectifs	
+* 1.3.	Opportunités	
 ## 2.	Méthode d’implémentation	
 2.1.	Choix des outils	
 2.2.	Choix des langages	
