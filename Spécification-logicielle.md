@@ -1,8 +1,8 @@
 ## Table des Matières
 
 - [Présentation du projet](#présentation-du-projet)
-- [Méthode d’implémentation](#méthode-d’-implémentation)
-- [Base de donnée](#base-de-donnée)
+- [Méthode d’implémentation](#méthode-d’implémentation)
+- [Base de données](#base-de-données)
 - [Version 1 ](#version-1)
 - [Version 2 ](#version-2)
 - [Conclusion](#conclusion)
