@@ -1,6 +1,6 @@
 ## Table des Matières
 
-- [[1. Présentation du projet|#1. Présentation du projet]]
+- [1. Présentation du projet](#1. Présentation du projet)
 - [2. Méthode d’implémentation](#implementation)
 - [3. Base de donnée](#BDD)
 - [4. Version 1 ](#DDL)
