@@ -4,7 +4,7 @@
 - [Méthode d’implémentation](#méthode-d’implémentation)
 - [Base de données](#base-de-données)
 - [Version 1 ](#version-1)
-- [Version 2 (Recherche et développement)](#version-2-(Recherche-et-développement))
+- [Version 2 (Recherche et développement)](#version-2-(recherche-et-développement))
 - [Conclusion](#conclusion)
 
 
