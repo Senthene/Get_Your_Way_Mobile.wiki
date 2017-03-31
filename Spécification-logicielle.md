@@ -1,6 +1,3 @@
-[Schéma-Conceptuel](https://drive.google.com/open?id=0B8aMSCOAhduHbmJlZVpHR3hBRW8)!
-
-
 ## Table des Matières
 
 - [1. Présentation du projet](#presentation)
@@ -46,7 +43,7 @@ Côté mobile le langage supporté par Android studio est le "JAVA". C'est pouqu
 3.1.	Conception de base de donnée	
 
 Le même schéma conceptuel que la base de données du serveur est utilisé pour permettre une mise à jour complète et bien sûr optimiser le temps de développement.
-Le schéma joint à ce projet n'est pas la dernière version. Elle est modifiée pour s'adapter à nos nouveaux besoins (évolution, découverte d'une nouvelle technologie), notamment pour l'insertion d'une carte dans la base. 
+Le schéma joint à ce projet ([Schéma-Conceptuel](https://drive.google.com/open?id=0B8aMSCOAhduHbmJlZVpHR3hBRW8)) n'est pas la dernière version. Elle est modifiée pour s'adapter à nos nouveaux besoins (évolution, découverte d'une nouvelle technologie), notamment pour l'insertion d'une carte dans la base. 
 
 3.2.	Choix de la base de donnée	
 
