@@ -4,7 +4,7 @@
 ## Table des Matières
 
 - [Introduction](#introduction)
-- [Installation et démarrage de l'application mobile](#installation)
+- [Installation et démarrage de l'application mobile](#installation-et-démarrage-de-l'application-mobile)
 - [Utilisation](#utilisation)
 - [A venir](#avenir)
 - [License](#license)
