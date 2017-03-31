@@ -10,7 +10,7 @@
 - [License](#license)
 
 ## Introduction
-[test](## Introduction)
+
 Get Your Way est une application de "navigation" piétonne au sein d'un bâtiment. Elle permet au sein de ce dit bâtiment de se rendre d'un point A à un point B grâce à un algorithme de calcul de plus court chemin. Celui ci pourra être calculé en fonction de plusieurs critères liés à une préférence de trajet, une nécessité "d'handi-accessibilité", etc...
 
 Cette solution se décompose en deux outils:
