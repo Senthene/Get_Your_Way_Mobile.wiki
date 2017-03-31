@@ -1,6 +1,6 @@
 ## Table des Matières
 
-- [1. Présentation du projet](#1.-présentation-du-projet)
+- [1. Présentation du projet](#présentation-du-projet)
 - [2. Méthode d’implémentation](#implementation)
 - [3. Base de donnée](#3.-base-de-donnée)
 - [4. Version 1 ](#4.-version-1)
