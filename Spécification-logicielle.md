@@ -6,8 +6,8 @@
 - [1. Présentation du projet](#presentation)
 - [2. Méthode d’implémentation](#implementation)
 - [3. Base de donnée](#BDD)
-- [4. Version 1 (Développement logiciel libre)]
-- [5. Version 2 (Recherche et développement)]
+- [4. Version 1 ](#DDL)
+- [5. Version 2 ](#R&D)
 - [6. Organisation GitHub](#github)
 - [7. Conclusion](#conclusion)
 
