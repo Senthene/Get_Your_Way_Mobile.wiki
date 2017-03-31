@@ -4,7 +4,7 @@
 - [Méthode d’implémentation](#méthode-d’implémentation)
 - [Base de données](#base-de-données)
 - [Version 1 ](#version-1)
-- [Version 2 (Recherche et développement)](#version-2-(recherche-et-développement))
+- [Version 2_Recherche et développement](#version-2_recherche-et-développement)
 - [Conclusion](#conclusion)
 
 
@@ -68,7 +68,7 @@ Pendant ce temps toute la partie implémentation de l'interface utilisateur mobi
 - Les requêtes sql permettant de manipuler la base
 - connexion à la base de données du serveur pour récupérer une carte et alimenter la base interne.
 
-## Version 2 (Recherche et développement)
+## Version 2_Recherche et développement
 
 ### Objectifs
 
