@@ -23,33 +23,33 @@ C'est là qu'intervient notre application "GET YOUR WAY". Cette application remp
 
 Plusieurs opportunités s'offre à nous. Notre application n'est pas fermé à un type de bâtiment mais ouvert à tous (Aéroport, hôpitaux, gare...). Nous visons donc le monde entier. Et bien sûr il même si il existe des applications de se type sur le marché, aucune ne sort du lot pour dominer se marché.
 
-## 2.	Méthode d’implémentation	
+## 2. Méthode d’implémentation	
 
 Pour commencer nous avons opté pour deux implémentations différentes :
 - Partie WEB (insertion de la carte par l'administrateur du bâtiment)
 - Partie MOBILE (GPS indoor)
 
-2.1.	Choix des outils
+2.1. Choix des outils
 
 Concernant l'application, au vu du temps qui nous été accordé pour développer l'application, nous avons décider d'utiliser une technologie déjà utilisée plutôt que d'en apprendre une nouvelle. Android Studio remplit le rôle du plateforme de développement. On déploie donc l'application sur la plateforme Android connu par toute l'équipe.
 Mais nous envisageons d'arriver à terme de se projet en utilisant toutes les technologies pouvant être utiles à notre application. Et donc de déployer l'application sur deux plateforme ou même trois (Ios, Android, Windows) en utilisant un outil de développement cross plateforme. 
 
-2.2.	Choix des langages	
+2.2. Choix des langages	
 
 Côté mobile le langage supporté par Android studio est le "JAVA". C'est pouquoi aussi nous utilisons cette outils, toute l'équipe maîtrise se langage.
 
-## 3.	Base de données	
+## 3. Base de données	
 
-3.1.	Conception de base de donnée	
+3.1. Conception de base de donnée	
 
 Le même schéma conceptuel que la base de données du serveur est utilisé pour permettre une mise à jour complète et bien sûr optimiser le temps de développement.
 Le schéma joint à ce projet ([Schéma-Conceptuel](https://drive.google.com/open?id=0B8aMSCOAhduHbmJlZVpHR3hBRW8)) n'est pas la dernière version. Elle est modifiée pour s'adapter à nos nouveaux besoins (évolution, découverte d'une nouvelle technologie), notamment pour l'insertion d'une carte dans la base. 
 
-3.2.	Choix de la base de donnée	
+3.2. Choix de la base de donnée	
 
 L'application fonctionne en mode hors ligne. L'utilisateur doit donc stocker toutes les cartes des bâtiment dans sont téléphone. Il nous fallait donc une base de données locale est légère. SQLITE remplit se rôle. Très simple utiliser et à mettre en place. Tout de même une Base sera présente sur le serveur pour permettre à l'utilisateur de télécharger de nouvelles cartes ou de mettre à jour ceux déjà téléchargées via une connexion internet requise.
 
-## 4.	Version 1 (Développement logiciel libre)
+## 4. Version 1 (Développement logiciel libre)
 
 4.1. Objectifs
 
@@ -69,7 +69,7 @@ Pendant ce temps toute la partie implémentation de l'interface utilisateur mobi
 - Les requêtes sql permettant de manipuler la base
 - connexion à la base de données du serveur pour récupérer une carte et alimenter la base interne.
 
-## 5.	Version 2 (Recherche et développement)
+## 5. Version 2 (Recherche et développement)
 
 5.1. Objectifs
 
