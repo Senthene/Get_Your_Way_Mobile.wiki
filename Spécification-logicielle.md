@@ -1,20 +1,20 @@
 ## Table des Matières
 
-- [1. Présentation du projet](#présentation-du-projet)
-- [2. Méthode d’implémentation](#implementation)
-- [3. Base de donnée](#3.-base-de-donnée)
-- [4. Version 1 ](#4.-version-1)
-- [5. Version 2 ](#5.-version-2)
-- [6. Conclusion](#conclusion)
+- [Présentation du projet](#présentation-du-projet)
+- [Méthode d’implémentation](#implementation)
+- [Base de donnée](#base-de-donnée)
+- [Version 1 ](#version-1)
+- [Version 2 ](#version-2)
+- [Conclusion](#conclusion)
 
 
-## 1. Présentation du projet
+## Présentation du projet
 
-* 1.1.	Contexte	
+#* Contexte	
 
 Toute personne à déjà connu une situation de désorientation dans un immense bâtiment sans savoir où aller et sans même savoir comment sortir.
 
-* 1.2.	Objectifs	
+#* Objectifs	
 
 C'est là qu'intervient notre application "GET YOUR WAY". Cette application remplit le rôle du GPS indoor. Elle permet de se localiser à l’intérieur d'un bâtiment sans connexion internet. Plusieurs méthodes de localisation sont proposées pour que la personne se repère aussi précisément que possible. Et enfin via l'application l'utilisateur optimisera le temps de marche en utilisant le chemin le plus court pour aller à une destination (indiqué par l'utilisateur). 
 
