@@ -10,7 +10,7 @@
 
 ## Présentation du projet
 
-#* Contexte	
+## Contexte	
 
 Toute personne à déjà connu une situation de désorientation dans un immense bâtiment sans savoir où aller et sans même savoir comment sortir.
 
