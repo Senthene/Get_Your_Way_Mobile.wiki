@@ -3,7 +3,7 @@
 - [Présentation du projet](#présentation-du-projet)
 - [Méthode d’implémentation](#méthode-d’implémentation)
 - [Base de données](#base-de-données)
-- [Version 1 ](#version-1)
+- [Version 1_Développement logiciel libre](#version-1_développement-logiciel-libre)
 - [Version 2_Recherche et développement](#version-2_recherche-et-développement)
 - [Conclusion](#conclusion)
 
@@ -48,7 +48,7 @@ Le schéma joint à ce projet ([Schéma-Conceptuel](https://drive.google.com/ope
 
 L'application fonctionne en mode hors ligne. L'utilisateur doit donc stocker toutes les cartes des bâtiment dans sont téléphone. Il nous fallait donc une base de données locale est légère. SQLITE remplit se rôle. Très simple utiliser et à mettre en place. Tout de même une Base sera présente sur le serveur pour permettre à l'utilisateur de télécharger de nouvelles cartes ou de mettre à jour ceux déjà téléchargées via une connexion internet requise.
 
-## Version 1 (Développement logiciel libre)
+## Version 1_Développement logiciel libre
 
 ### Objectifs
 
