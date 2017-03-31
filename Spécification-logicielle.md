@@ -14,7 +14,9 @@
 
 ## 1. Présentation du projet
 * 1.1.	Contexte	
+** Toute personne à déjà connu une situation de désorientation dans un immense bâtiment sans savoir où aller et sans même savoir comment sortir.
 * 1.2.	Objectifs	
+** C'est là qu'intervient notre application "GET YOUR WAY".
 * 1.3.	Opportunités	
 ## 2.	Méthode d’implémentation	
 2.1.	Choix des outils	
