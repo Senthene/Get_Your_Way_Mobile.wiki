@@ -2,11 +2,10 @@
 
 - [1. Présentation du projet](#1.-présentation-du-projet)
 - [2. Méthode d’implémentation](#implementation)
-- [3. Base de donnée](#BDD)
-- [4. Version 1 ](#DDL)
-- [5. Version 2 ](##5.-version-2)
-- [6. Organisation GitHub](#github)
-- [7. Conclusion](#conclusion)
+- [3. Base de donnée](#3.-base-de-donnée)
+- [4. Version 1 ](#4.-version-1)
+- [5. Version 2 ](#5.-version-2)
+- [6. Conclusion](#6.-conclusion)
 
 
 ## 1. Présentation du projet
@@ -91,7 +90,7 @@ Côté mobile l'adaptation est donc nécessaire. Le schéma conceptuel devait ê
 Nous envisageons aussi de proposer d'autres méthodes de localisations autre que le QR code pour plus de précisions, ce que la triangulations du WIFI nous offrait pas.
 
 	
-## 7.	Conclusion
+## 6.	Conclusion
 
 Pour conclure, ce projet est très enrichissant et intéressant. Nous avons une grande opportunités en développant ce projet. D'une partie pour l'innovation, d'une autre partie pour le côté recherche et développement. 
 Nous comptant mener ce projet à termes en utilisant toutes les méthodes, outils et technologies, pour optimiser au maximum l'application.
